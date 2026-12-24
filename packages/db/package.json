@@ -19,13 +19,13 @@
     "backfill-rollups": "tsx --env-file-if-exists=../../.env src/cli/backfill-rollups.ts"
   },
   "dependencies": {
-    "@clickhouse/client": "^1.24.1",
+    "@clickhouse/client": "^1.26.0",
     "@fleetscope/schema": "workspace:*",
     "pino": "^10.4.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   }
 }
